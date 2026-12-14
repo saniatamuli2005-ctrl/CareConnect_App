@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareConnect | Support Is Always Here</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">CareConnect</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Helplines</a>
+            <a href="#awareness">Mental Health</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>You Are Not Alone.</h1>
+
+        <p>
+            Your well-being matters. Find trusted support,
+            important helpline numbers and mental health resources
+            all in one place.
+        </p>
+
+        <a href="#services" class="main-button">
+            Explore Helplines
+        </a>
+    </section>
+
+    <section class="search-section" id="services">
+        <h2>Find the Help You Need</h2>
+
+        <p>Search for a helpline or choose a category.</p>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search helpline or service..."
+        >
+
+        <div class="categories">
+
+            <div class="category-card" data-category="Emergency">
+                <h3>Emergency</h3>
+                <p>Emergency assistance and support.</p>
+            </div>
+
+            <div class="category-card" data-category="Mental Health">
+                <h3>Mental Health</h3>
+                <p>Emotional and psychological support.</p>
+            </div>
+
+            <div class="category-card" data-category="Women">
+                <h3>Women</h3>
+                <p>Support and protection services.</p>
+            </div>
+
+            <div class="category-card" data-category="Children">
+                <h3>Children</h3>
+                <p>Child safety and protection services.</p>
+            </div>
+
+            <div class="category-card" data-category="Healthcare">
+                <h3>Healthcare</h3>
+                <p>Health-related assistance.</p>
+            </div>
+
+            <div class="category-card" data-category="Senior Citizens">
+                <h3>Senior Citizens</h3>
+                <p>Support for elderly people.</p>
+            </div>
+
+        </div>
+
+        <div id="results">
+            <p>Select a category to explore available support.</p>
+        </div>
+    </section>
+
+    <section class="awareness" id="awareness">
+        <h2>Your Mental Health Matters</h2>
+
+        <p>
+            Mental health is just as important as physical health.
+            Talking to someone, asking for help and taking care
+            of yourself are important steps towards well-being.
+        </p>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About CareConnect</h2>
+
+        <p>
+            CareConnect is a helpline directory designed to make
+            important support services easier to find and access.
+            Our goal is to spread awareness and connect people
+            with the right support.
+        </p>
+    </section>
+
+    <footer>
+        <p>
+            CareConnect | Support Is Always Here
+        </p>
+        <p>
+            This application does not replace professional
+            medical advice or emergency services.
+        </p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

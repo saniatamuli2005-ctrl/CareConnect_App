@@ -1,0 +1,280 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f9fc;
+    color: #263746;
+}
+
+/* Navigation */
+
+header {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #287c83;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #354b5c;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #287c83;
+}
+
+/* Welcome section */
+
+.hero {
+    min-height: 430px;
+    padding: 100px 10%;
+    text-align: center;
+    background: linear-gradient(135deg, #d9f1ef, #e8f1fb);
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #216b72;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #465b6b;
+}
+
+.main-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 28px;
+    background: #287c83;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: #1c6269;
+    transform: translateY(-3px);
+}
+
+/* Search section */
+
+.search-section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.search-section h2,
+.awareness h2,
+.about h2 {
+    font-size: 32px;
+    color: #216b72;
+    margin-bottom: 15px;
+}
+
+.search-section > p {
+    margin-bottom: 25px;
+    color: #657786;
+}
+
+#searchInput {
+    width: 80%;
+    max-width: 600px;
+    padding: 16px 20px;
+    border: 1px solid #cbdde2;
+    border-radius: 30px;
+    outline: none;
+    font-size: 16px;
+}
+
+#searchInput:focus {
+    border-color: #287c83;
+    box-shadow: 0 0 8px rgba(40,124,131,0.2);
+}
+
+/* Category cards */
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.category-card {
+    background: white;
+    padding: 35px 20px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+    cursor: pointer;
+    transition: 0.3s;
+    border: 1px solid #e5eeee;
+}
+
+.category-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(40,124,131,0.15);
+}
+
+.category-card h3 {
+    color: #287c83;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.category-card p {
+    color: #657786;
+    line-height: 1.6;
+}
+
+/* Search results */
+
+#results {
+    margin-top: 30px;
+    line-height: 1.8;
+}
+
+/* Awareness section */
+
+.awareness {
+    background: #e3f3f1;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.awareness p,
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+    font-size: 17px;
+    color: #526575;
+}
+
+/* About section */
+
+.about {
+    padding: 70px 10%;
+    text-align: center;
+    background: white;
+}
+
+/* Footer */
+
+footer {
+    background: #244e55;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 75px 6%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .categories {
+        grid-template-columns: 1fr;
+    }
+
+    #searchInput {
+        width: 100%;
+    }
+
+    .search-section h2,
+    .awareness h2,
+    .about h2 {
+        font-size: 26px;
+    }
+}
+
+/* Helpline result cards */
+
+.result-card {
+    background: white;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+    border: 1px solid #dcebea;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+}
+
+.result-card h3 {
+    color: #287c83;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.result-card p {
+    color: #526575;
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.call-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 11px 24px;
+    background: #287c83;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.call-button:hover {
+    background: #1c6269;
+}
